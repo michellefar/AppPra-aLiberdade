@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/ic_launcher_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtCuriosidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20dp"
+        android:text="🎄 ILUMINAÇÃO DE NATAL
+
+Tradição natalina: A Praça da Liberdade é famosa por sua iluminação de Natal, que atrai milhares de visitantes todos os anos.
+
+Espetáculo de luzes: As árvores, fontes e palmeiras recebem iluminação especial com temas natalinos, criando um cenário mágico e fotogênico.
+
+Eventos e apresentações: Além da decoração, o espaço costuma receber corais, bandas e espetáculos infantis durante o mês de dezembro.
+
+Atração turística: A iluminação natalina já foi eleita uma das mais bonitas do Brasil e movimenta o turismo local no fim do ano."
+        android:textColor="#ffffff"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/imgCuriosidade4"
+        android:layout_width="250dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/natal" />
+
+    <Button
+        android:id="@+id/btnLigar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ligar para Prefeitura" />
+
+    <Button
+        android:id="@+id/btnSite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir no Google Maps" />
+</LinearLayout>

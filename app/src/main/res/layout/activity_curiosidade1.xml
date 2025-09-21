@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/ic_launcher_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtCuriosidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20dp"
+        android:text="🏛️ HISTÓRIA DA PRAÇA DA LIBERDADE
+               Inauguração: A Praça da Liberdade foi inaugurada em 1898, junto com a fundação da cidade de Belo Horizonte, que substituiu Ouro Preto como capital de Minas Gerais. Símbolo do poder político: A praça foi idealizada para ser o centro do poder do novo estado. Ao seu redor foram construídos os prédios dos principais órgãos do governo mineiro, como o Palácio da Liberdade (residência oficial do governador).  Estilo e urbanismo: Inspirada nos jardins europeus, especialmente os de Paris, a praça apresenta um traçado simétrico, com alamedas, fontes e canteiros floridos."
+        android:textColor="#ffffff"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/imgCuriosidade1"
+        android:layout_width="250dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/praca" />
+
+    <Button
+        android:id="@+id/btnLigar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ligar para Prefeitura" />
+
+    <Button
+        android:id="@+id/btnSite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir no Google Maps" />
+</LinearLayout>

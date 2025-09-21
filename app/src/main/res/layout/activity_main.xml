@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@drawable/ic_launcher_background"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="80dp"
+        android:text="Curiosidades da Praça da Liberdade"
+        android:textColor="#ffffff"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <ImageView
+        android:id="@+id/imgPraca"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="40dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/praca_liberdade" />
+
+
+
+    <Button
+        android:id="@+id/btnCuriosidade1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="História da Praça" />
+
+    <Button
+        android:id="@+id/btnCuriosidade2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jardins da Praça" />
+
+    <Button
+        android:id="@+id/btnCuriosidade3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Circuito Cultural" />
+
+    <Button
+        android:id="@+id/btnCuriosidade4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iluminação de Natal" />
+
+
+</LinearLayout>
+
+

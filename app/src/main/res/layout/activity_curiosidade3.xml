@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/ic_launcher_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtCuriosidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20dp"
+        android:text="🖼️ CIRCUITO LIBERDADE (CIRCUITO CULTURAL)
+
+Maior circuito cultural do Brasil: O Circuito Liberdade reúne mais de 30 instituições culturais em torno da praça, sendo o maior corredor cultural do país.
+
+Museus e espaços interativos: Entre os espaços do circuito estão o CCBB-BH (Centro Cultural Banco do Brasil), o Memorial Minas Gerais Vale, o Museu das Minas e do Metal, e a Casa Fiat de Cultura."
+        android:textColor="#ffffff"
+        android:textSize="18sp" />
+
+    <ImageView
+        android:id="@+id/imgCuriosidade3"
+        android:layout_width="250dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/circuito_cultural" />
+
+    <Button
+        android:id="@+id/btnLigar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ligar para Prefeitura" />
+
+    <Button
+        android:id="@+id/btnSite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir Site/Maps" />
+</LinearLayout>

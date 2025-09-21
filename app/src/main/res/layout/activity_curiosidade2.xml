@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/ic_launcher_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtCuriosidade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🌺 JARDINS DA PRAÇA
+
+Estilo francês: Os jardins da praça seguem o estilo dos jardins clássicos franceses, com canteiros geométricos, fontes e palmeiras imperiais.
+
+Espécies variadas: O paisagismo mistura espécies nativas e exóticas, como ipês, magnólias e palmeiras, que deixam a praça colorida em diferentes épocas do ano."
+        android:textColor="#ffffff"
+        android:textSize="18sp"
+        android:paddingBottom="20dp" />
+
+    <ImageView
+        android:id="@+id/imgCuriosidade2"
+        android:layout_width="250dp"
+        android:layout_height="150dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/praca_jardim" />
+
+    <Button
+        android:id="@+id/btnLigar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ligar para Prefeitura" />
+
+    <Button
+        android:id="@+id/btnSite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Abrir no Google Maps" />
+</LinearLayout>
